@@ -1,0 +1,82 @@
+{
+  "confederations": [
+    {
+      "name": "AFC",
+      "teams": [
+        { "country": "Australia", "coach": "Tony Popovic", "captain": "Mathew Ryan", "squad": [] },
+        { "country": "Iran", "coach": "Amir Ghalenoei", "captain": "Ehsan Hajsafi", "squad": [] },
+        { "country": "Iraq", "coach": "Graham Arnold", "captain": "Jalal Hassan", "squad": [] },
+        { "country": "Japan", "coach": "Hajime Moriyasu", "captain": "Wataru Endo", "squad": [] },
+        { "country": "Jordan", "coach": "Jamal Sellami", "captain": "Ihsan Haddad", "squad": [] },
+        { "country": "Qatar", "coach": "Julen Lopetegui", "captain": "Hassan Al-Haydos", "squad": [] },
+        { "country": "Saudi Arabia", "coach": "Georgios Donis", "captain": "Salem Al-Dawsari", "squad": [] },
+        { "country": "South Korea", "coach": "Hong Myung-bo", "captain": "Son Heung-min", "squad": [] },
+        { "country": "Uzbekistan", "coach": "Fabio Cannavaro", "captain": "Eldor Shomurodov", "squad": [] }
+      ]
+    },
+    {
+      "name": "CAF",
+      "teams": [
+        { "country": "Algeria", "coach": "Vladimir Petković", "captain": "Riyad Mahrez", "squad": [] },
+        { "country": "Cape Verde", "coach": "Bubista", "captain": "Ryan Mendes", "squad": [] },
+        { "country": "DR Congo", "coach": "Sébastien Desabre", "captain": "Chancel Mbemba", "squad": [] },
+        { "country": "Egypt", "coach": "Hossam Hassan", "captain": "Mohamed Salah", "squad": [] },
+        { "country": "Ghana", "coach": "Carlos Queiroz", "captain": "Jordan Ayew", "squad": [] },
+        { "country": "Ivory Coast", "coach": "Emerse Faé", "captain": "Franck Kessié", "squad": [] },
+        { "country": "Morocco", "coach": "Mohamed Ouahbi", "captain": "Achraf Hakimi", "squad": [] },
+        { "country": "Senegal", "coach": "Pape Thiaw", "captain": "Kalidou Koulibaly", "squad": [] },
+        { "country": "South Africa", "coach": "Hugo Broos", "captain": "Ronwen Williams", "squad": [] },
+        { "country": "Tunisia", "coach": "Hervé Renard", "captain": "Ellyes Skhiri", "squad": [] }
+      ]
+    },
+    {
+      "name": "CONCACAF",
+      "teams": [
+        { "country": "Canada", "coach": "Jesse Marsch", "captain": "Alphonso Davies", "squad": [] },
+        { "country": "Curaçao", "coach": "Dick Advocaat", "captain": "Leandro Bacuna", "squad": [] },
+        { "country": "Haiti", "coach": "Sébastien Migné", "captain": "Johny Placide", "squad": [] },
+        { "country": "Mexico", "coach": "Javier Aguirre", "captain": "Edson Álvarez", "squad": [] },
+        { "country": "Panama", "coach": "Thomas Christiansen", "captain": "Aníbal Godoy", "squad": [] },
+        { "country": "United States", "coach": "Mauricio Pochettino", "captain": "Tim Ream", "squad": [] }
+      ]
+    },
+    {
+      "name": "CONMEBOL",
+      "teams": [
+        { "country": "Argentina", "coach": "Lionel Scaloni", "captain": "Lionel Messi", "squad": [] },
+        { "country": "Brazil", "coach": "Carlo Ancelotti", "captain": "Marquinhos", "squad": [] },
+        { "country": "Colombia", "coach": "Néstor Lorenzo", "captain": "James Rodríguez", "squad": [] },
+        { "country": "Ecuador", "coach": "Sebastián Beccacece", "captain": "Enner Valencia", "squad": [] },
+        { "country": "Paraguay", "coach": "Gustavo Alfaro", "captain": "Gustavo Gómez", "squad": [] },
+        { "country": "Uruguay", "coach": "Marcelo Bielsa", "captain": "José María Giménez", "squad": [] }
+      ]
+    },
+    {
+      "name": "OFC",
+      "teams": [
+        { "country": "New Zealand", "coach": "Darren Bazeley", "captain": "Chris Wood", "squad": [] }
+      ]
+    },
+    {
+      "name": "UEFA",
+      "teams": [
+        { "country": "Austria", "coach": "Ralf Rangnick", "captain": "David Alaba", "squad": [] },
+        { "country": "Belgium", "coach": "Rudi Garcia", "captain": "Youri Tielemans", "squad": [] },
+        { "country": "Bosnia and Herzegovina", "coach": "Sergej Barbarez", "captain": "Edin Džeko", "squad": [] },
+        { "country": "Croatia", "coach": "Zlatko Dalić", "captain": "Luka Modrić", "squad": [] },
+        { "country": "Czech Republic", "coach": "Miroslav Koubek", "captain": "Ladislav Krejčí", "squad": [] },
+        { "country": "England", "coach": "Thomas Tuchel", "captain": "Harry Kane", "squad": [] },
+        { "country": "France", "coach": "Didier Deschamps", "captain": "Kylian Mbappé", "squad": [] },
+        { "country": "Germany", "coach": "Julian Nagelsmann", "captain": "Joshua Kimmich", "squad": [] },
+        { "country": "Netherlands", "coach": "Ronald Koeman", "captain": "Virgil van Dijk", "squad": [] },
+        { "country": "Norway", "coach": "Ståle Solbakken", "captain": "Martin Ødegaard", "squad": [] },
+        { "country": "Portugal", "coach": "Roberto Martínez", "captain": "Cristiano Ronaldo", "squad": [] },
+        { "country": "Scotland", "coach": "Steve Clarke", "captain": "Andy Robertson", "squad": [] },
+        { "country": "Spain", "coach": "Luis de la Fuente", "captain": "Rodri", "squad": [] },
+        { "country": "Sweden", "coach": "Graham Potter", "captain": "Victor Lindelöf", "squad": [] },
+        { "country": "Switzerland", "coach": "Murat Yakin", "captain": "Granit Xhaka", "squad": [] },
+        { "country": "Turkey", "coach": "Vincenzo Montella", "captain": "Hakan Çalhanoğlu", "squad": [] }
+      ]
+    }
+  ]
+}

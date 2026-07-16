@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="fifa_navy_dark">#000B1D</color>
+    <color name="fifa_navy_light">#011E46</color>
+    <color name="fifa_blue">#007AFF</color>
+    <color name="fifa_search_bg">#1A2B44</color>
+    <color name="fifa_text_secondary">#8E9DB2</color>
+    <color name="fifa_divider">#1A3256</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

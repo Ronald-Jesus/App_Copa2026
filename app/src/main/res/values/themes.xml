@@ -1,0 +1,31 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.App_Copa2026" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">#0B1221</item>
+        <item name="android:statusBarColor">#0B1221</item>
+    </style>
+
+    <style name="Theme.App_Copa2026" parent="Base.Theme.App_Copa2026" />
+
+    <style name="Theme.App.Splash" parent="Theme.App_Copa2026">
+        <item name="android:windowBackground">#0B1221</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+
+    <style name="CircleImage">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="RoundedCornerImage">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">4dp</item>
+    </style>
+
+    <style name="TabLabelAppearance" parent="TextAppearance.Design.Tab">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:fontFamily">sans-serif-black</item>
+    </style>
+</resources>

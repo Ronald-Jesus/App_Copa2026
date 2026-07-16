@@ -1,0 +1,401 @@
+{
+  "tournament": "FIFA World Cup 2026",
+  "totalStadiums": 16,
+  "hostCountries": ["United States", "Mexico", "Canada"],
+  "dataAsOf": "2026-07-02",
+  "note": "Tournament is in progress (started June 11, 2026). Group Stage matches below have confirmed teams. Knockout-stage entries (Round of 32 onward) show the stage and confirmed date; matchups depend on group standings and were not all finalized in sources at time of writing.",
+  "stadiums": [
+    {
+      "id": "kansas_city",
+      "name": "Arrowhead Stadium",
+      "fifaName": "Kansas City Stadium",
+      "city": "Kansas City",
+      "state": "Missouri",
+      "country": "United States",
+      "capacity": 73000,
+      "yearOpened": 1972,
+      "architecturalStyle": "Classic open-air bowl, traditional American football stadium design",
+      "historicalFacts": [
+        "Guinness World Record for loudest outdoor stadium: 142.2 decibels (2014)",
+        "Home of the Kansas City Chiefs (NFL) since it opened in 1972",
+        "Never hosted a World Cup match before 2026"
+      ],
+      "matchesHosted": [
+        { "teams": "Argentina vs. Algeria", "date": "2026-06-16", "displayDate": "Jun 16, 2026", "stage": "Group Stage" },
+        { "teams": "Ecuador vs. Curaçao", "date": "2026-06-20", "displayDate": "Jun 20, 2026", "stage": "Group Stage" },
+        { "teams": "Tunisia vs. Netherlands", "date": "2026-06-25", "displayDate": "Jun 25, 2026", "stage": "Group Stage" },
+        { "teams": "Algeria vs. Austria", "date": "2026-06-27", "displayDate": "Jun 27, 2026", "stage": "Group Stage" },
+        { "teams": "TBD", "date": "2026-07-03", "displayDate": "Jul 3, 2026", "stage": "Round of 16" },
+        { "teams": "TBD", "date": "2026-07-11", "displayDate": "Jul 11, 2026", "stage": "Quarterfinal" }
+      ]
+    },
+    {
+      "id": "dallas",
+      "name": "AT&T Stadium",
+      "fifaName": "Dallas Stadium",
+      "city": "Arlington",
+      "state": "Texas",
+      "country": "United States",
+      "capacity": 94000,
+      "yearOpened": 2009,
+      "architecturalStyle": "Retractable roof, arched steel-and-glass structure with massive suspended video screens",
+      "historicalFacts": [
+        "Nicknamed 'Jerry's World' after Cowboys owner Jerry Jones",
+        "Hosts more matches than any other 2026 venue: nine in total, including a semifinal",
+        "Hosted Super Bowl XLV (2011) and the NCAA Final Four"
+      ],
+      "matchesHosted": [
+        { "teams": "Netherlands vs. Japan", "date": "2026-06-14", "displayDate": "Jun 14, 2026", "stage": "Group Stage" },
+        { "teams": "England vs. Croatia", "date": "2026-06-17", "displayDate": "Jun 17, 2026", "stage": "Group Stage" },
+        { "teams": "Argentina vs. Austria", "date": "2026-06-22", "displayDate": "Jun 22, 2026", "stage": "Group Stage" },
+        { "teams": "Japan vs. Sweden", "date": "2026-06-25", "displayDate": "Jun 25, 2026", "stage": "Group Stage" },
+        { "teams": "Jordan vs. Algeria", "date": "2026-06-27", "displayDate": "Jun 27, 2026", "stage": "Group Stage" },
+        { "teams": "TBD", "date": "2026-06-30", "displayDate": "Jun 30, 2026", "stage": "Round of 32" },
+        { "teams": "TBD", "date": "2026-07-03", "displayDate": "Jul 3, 2026", "stage": "Round of 32" },
+        { "teams": "TBD", "date": "2026-07-06", "displayDate": "Jul 6, 2026", "stage": "Round of 16" },
+        { "teams": "TBD", "date": "2026-07-14", "displayDate": "Jul 14, 2026", "stage": "Semifinal" }
+      ]
+    },
+    {
+      "id": "boston",
+      "name": "Gillette Stadium",
+      "fifaName": "Boston Stadium",
+      "city": "Foxborough",
+      "state": "Massachusetts",
+      "country": "United States",
+      "capacity": 65000,
+      "yearOpened": 2002,
+      "architecturalStyle": "22-story lighthouse and bridge structure inspired by New England's maritime heritage",
+      "historicalFacts": [
+        "The stadium's lighthouse stands 218 feet tall with a 360-degree observation deck",
+        "Replaced Foxboro Stadium, a 1994 FIFA World Cup venue",
+        "Home of the New England Patriots (NFL) and New England Revolution (MLS)"
+      ],
+      "matchesHosted": [
+        { "teams": "Haiti vs. Scotland", "date": "2026-06-13", "displayDate": "Jun 13, 2026", "stage": "Group Stage" },
+        { "teams": "Iraq vs. Norway", "date": "2026-06-16", "displayDate": "Jun 16, 2026", "stage": "Group Stage" },
+        { "teams": "Scotland vs. Morocco", "date": "2026-06-19", "displayDate": "Jun 19, 2026", "stage": "Group Stage" },
+        { "teams": "England vs. Ghana", "date": "2026-06-23", "displayDate": "Jun 23, 2026", "stage": "Group Stage" },
+        { "teams": "Norway vs. France", "date": "2026-06-26", "displayDate": "Jun 26, 2026", "stage": "Group Stage" },
+        { "teams": "TBD", "date": "2026-06-29", "displayDate": "Jun 29, 2026", "stage": "Round of 32" },
+        { "teams": "TBD", "date": "2026-07-09", "displayDate": "Jul 9, 2026", "stage": "Quarterfinal" }
+      ]
+    },
+    {
+      "id": "miami",
+      "name": "Hard Rock Stadium",
+      "fifaName": "Miami Stadium",
+      "city": "Miami Gardens",
+      "state": "Florida",
+      "country": "United States",
+      "capacity": 65000,
+      "yearOpened": 1987,
+      "architecturalStyle": "Four-corner canopy roof that shades fans while keeping the pitch open to natural light",
+      "historicalFacts": [
+        "Has hosted the Super Bowl six times, second only to the Superdome",
+        "Hosted the 2024 Copa América final (Argentina vs. Colombia)",
+        "Hosts the 2026 Third Place Match on July 18"
+      ],
+      "matchesHosted": [
+        { "teams": "Saudi Arabia vs. Uruguay", "date": "2026-06-15", "displayDate": "Jun 15, 2026", "stage": "Group Stage" },
+        { "teams": "Uruguay vs. Cape Verde", "date": "2026-06-21", "displayDate": "Jun 21, 2026", "stage": "Group Stage" },
+        { "teams": "Brazil vs. Scotland", "date": "2026-06-24", "displayDate": "Jun 24, 2026", "stage": "Group Stage" },
+        { "teams": "Colombia vs. Portugal", "date": "2026-06-27", "displayDate": "Jun 27, 2026", "stage": "Group Stage" },
+        { "teams": "TBD", "date": "2026-07-03", "displayDate": "Jul 3, 2026", "stage": "Round of 32" },
+        { "teams": "TBD", "date": "2026-07-11", "displayDate": "Jul 11, 2026", "stage": "Quarterfinal" },
+        { "teams": "TBD", "date": "2026-07-18", "displayDate": "Jul 18, 2026", "stage": "Third Place Match" }
+      ]
+    },
+    {
+      "id": "san_francisco_bay_area",
+      "name": "Levi's Stadium",
+      "fifaName": "San Francisco Bay Area Stadium",
+      "city": "Santa Clara",
+      "state": "California",
+      "country": "United States",
+      "capacity": 71000,
+      "yearOpened": 2014,
+      "architecturalStyle": "Modern open-air design with a partial translucent canopy, built with a strong sustainability focus",
+      "historicalFacts": [
+        "Hosted Super Bowl 50 (2016) and Super Bowl LX (2026)",
+        "Home of the San Francisco 49ers (NFL)",
+        "The only US venue with no confirmed match beyond the Round of 32"
+      ],
+      "matchesHosted": [
+        { "teams": "Qatar vs. Switzerland", "date": "2026-06-13", "displayDate": "Jun 13, 2026", "stage": "Group Stage" },
+        { "teams": "Austria vs. Jordan", "date": "2026-06-16", "displayDate": "Jun 16, 2026", "stage": "Group Stage" },
+        { "teams": "Turkey vs. Paraguay", "date": "2026-06-19", "displayDate": "Jun 19, 2026", "stage": "Group Stage" },
+        { "teams": "Jordan vs. Algeria", "date": "2026-06-22", "displayDate": "Jun 22, 2026", "stage": "Group Stage" },
+        { "teams": "Paraguay vs. Australia", "date": "2026-06-25", "displayDate": "Jun 25, 2026", "stage": "Group Stage" },
+        { "teams": "TBD", "date": "2026-07-01", "displayDate": "Jul 1, 2026", "stage": "Round of 32" }
+      ]
+    },
+    {
+      "id": "philadelphia",
+      "name": "Lincoln Financial Field",
+      "fifaName": "Philadelphia Stadium",
+      "city": "Philadelphia",
+      "state": "Pennsylvania",
+      "country": "United States",
+      "capacity": 69000,
+      "yearOpened": 2003,
+      "architecturalStyle": "Open-air urban bowl, part of the South Philadelphia Sports Complex",
+      "historicalFacts": [
+        "Known as 'The Linc'; home of the Philadelphia Eagles (NFL)",
+        "Its Round of 16 match coincides with the 250th anniversary of the Declaration of Independence (July 4)",
+        "Sits next to Citizens Bank Park (Phillies) and Xfinity Mobile Arena (76ers/Flyers)"
+      ],
+      "matchesHosted": [
+        { "teams": "Ivory Coast vs. Ecuador", "date": "2026-06-14", "displayDate": "Jun 14, 2026", "stage": "Group Stage" },
+        { "teams": "Brazil vs. Haiti", "date": "2026-06-19", "displayDate": "Jun 19, 2026", "stage": "Group Stage" },
+        { "teams": "France vs. Iraq", "date": "2026-06-22", "displayDate": "Jun 22, 2026", "stage": "Group Stage" },
+        { "teams": "Curaçao vs. Ivory Coast", "date": "2026-06-25", "displayDate": "Jun 25, 2026", "stage": "Group Stage" },
+        { "teams": "Croatia vs. Ghana", "date": "2026-06-27", "displayDate": "Jun 27, 2026", "stage": "Group Stage" },
+        { "teams": "TBD", "date": "2026-07-04", "displayDate": "Jul 4, 2026", "stage": "Round of 16" }
+      ]
+    },
+    {
+      "id": "seattle",
+      "name": "Lumen Field",
+      "fifaName": "Seattle Stadium",
+      "city": "Seattle",
+      "state": "Washington",
+      "country": "United States",
+      "capacity": 69000,
+      "yearOpened": 2002,
+      "architecturalStyle": "Dramatic cantilevered partial roof over a compact open-air bowl",
+      "historicalFacts": [
+        "Replaced the Kingdome, which was demolished in 2000",
+        "Home of the Seattle Seahawks (NFL) and Seattle Sounders (MLS)",
+        "Hosted the United States' group match against Australia"
+      ],
+      "matchesHosted": [
+        { "teams": "Belgium vs. Egypt", "date": "2026-06-15", "displayDate": "Jun 15, 2026", "stage": "Group Stage" },
+        { "teams": "United States vs. Australia", "date": "2026-06-19", "displayDate": "Jun 19, 2026", "stage": "Group Stage" },
+        { "teams": "Bosnia-Herzegovina vs. Qatar", "date": "2026-06-24", "displayDate": "Jun 24, 2026", "stage": "Group Stage" },
+        { "teams": "Egypt vs. Iran", "date": "2026-06-26", "displayDate": "Jun 26, 2026", "stage": "Group Stage" },
+        { "teams": "TBD", "date": "2026-07-01", "displayDate": "Jul 1, 2026", "stage": "Round of 32" },
+        { "teams": "TBD", "date": "2026-07-06", "displayDate": "Jul 6, 2026", "stage": "Round of 16" }
+      ]
+    },
+    {
+      "id": "atlanta",
+      "name": "Mercedes-Benz Stadium",
+      "fifaName": "Atlanta Stadium",
+      "city": "Atlanta",
+      "state": "Georgia",
+      "country": "United States",
+      "capacity": 75000,
+      "yearOpened": 2017,
+      "architecturalStyle": "Octagonal design inspired by the Roman Pantheon, with a retractable 'camera aperture' roof",
+      "historicalFacts": [
+        "Hosted Super Bowl LIII (2019) and is scheduled to host again in 2028",
+        "Home of the Atlanta Falcons (NFL) and Atlanta United (MLS)",
+        "Hosts a 2026 semifinal on July 15"
+      ],
+      "matchesHosted": [
+        { "teams": "Spain vs. Cape Verde", "date": "2026-06-15", "displayDate": "Jun 15, 2026", "stage": "Group Stage" },
+        { "teams": "Czech Republic vs. South Africa", "date": "2026-06-18", "displayDate": "Jun 18, 2026", "stage": "Group Stage" },
+        { "teams": "Spain vs. Saudi Arabia", "date": "2026-06-21", "displayDate": "Jun 21, 2026", "stage": "Group Stage" },
+        { "teams": "Morocco vs. Haiti", "date": "2026-06-24", "displayDate": "Jun 24, 2026", "stage": "Group Stage" },
+        { "teams": "Congo vs. Uzbekistan", "date": "2026-06-27", "displayDate": "Jun 27, 2026", "stage": "Group Stage" },
+        { "teams": "TBD", "date": "2026-07-01", "displayDate": "Jul 1, 2026", "stage": "Round of 32" },
+        { "teams": "TBD", "date": "2026-07-07", "displayDate": "Jul 7, 2026", "stage": "Round of 16" },
+        { "teams": "TBD", "date": "2026-07-15", "displayDate": "Jul 15, 2026", "stage": "Semifinal" }
+      ]
+    },
+    {
+      "id": "new_york_new_jersey",
+      "name": "MetLife Stadium",
+      "fifaName": "New York New Jersey Stadium",
+      "city": "East Rutherford",
+      "state": "New Jersey",
+      "country": "United States",
+      "capacity": 82500,
+      "yearOpened": 2010,
+      "architecturalStyle": "Modern multipurpose bowl with a metallic gray facade",
+      "historicalFacts": [
+        "Hosts the 2026 WORLD CUP FINAL on July 19",
+        "Replaced Giants Stadium, a venue at the 1994 FIFA World Cup",
+        "Hosted the 2016 Copa América Centenario final"
+      ],
+      "matchesHosted": [
+        { "teams": "Brazil vs. Morocco", "date": "2026-06-13", "displayDate": "Jun 13, 2026", "stage": "Group Stage" },
+        { "teams": "France vs. Senegal", "date": "2026-06-16", "displayDate": "Jun 16, 2026", "stage": "Group Stage" },
+        { "teams": "Norway vs. Senegal", "date": "2026-06-22", "displayDate": "Jun 22, 2026", "stage": "Group Stage" },
+        { "teams": "Ecuador vs. Germany", "date": "2026-06-25", "displayDate": "Jun 25, 2026", "stage": "Group Stage" },
+        { "teams": "Panama vs. England", "date": "2026-06-27", "displayDate": "Jun 27, 2026", "stage": "Group Stage" },
+        { "teams": "TBD", "date": "2026-06-30", "displayDate": "Jun 30, 2026", "stage": "Round of 32" },
+        { "teams": "TBD", "date": "2026-07-05", "displayDate": "Jul 5, 2026", "stage": "Round of 16" },
+        { "teams": "TBD", "date": "2026-07-19", "displayDate": "Jul 19, 2026", "stage": "Final" }
+      ]
+    },
+    {
+      "id": "houston",
+      "name": "NRG Stadium",
+      "fifaName": "Houston Stadium",
+      "city": "Houston",
+      "state": "Texas",
+      "country": "United States",
+      "capacity": 72000,
+      "yearOpened": 2002,
+      "architecturalStyle": "Retractable roof, modern multipurpose structure",
+      "historicalFacts": [
+        "Hosted the Super Bowl in 2004 and 2017",
+        "Home of the Houston Texans (NFL)",
+        "Hosted the 2024 NCAA football championship game"
+      ],
+      "matchesHosted": [
+        { "teams": "Germany vs. Curaçao", "date": "2026-06-14", "displayDate": "Jun 14, 2026", "stage": "Group Stage" },
+        { "teams": "Portugal vs. Congo", "date": "2026-06-17", "displayDate": "Jun 17, 2026", "stage": "Group Stage" },
+        { "teams": "Netherlands vs. Sweden", "date": "2026-06-20", "displayDate": "Jun 20, 2026", "stage": "Group Stage" },
+        { "teams": "Portugal vs. Uzbekistan", "date": "2026-06-23", "displayDate": "Jun 23, 2026", "stage": "Group Stage" },
+        { "teams": "Cape Verde vs. Saudi Arabia", "date": "2026-06-26", "displayDate": "Jun 26, 2026", "stage": "Group Stage" },
+        { "teams": "TBD", "date": "2026-06-29", "displayDate": "Jun 29, 2026", "stage": "Round of 32" },
+        { "teams": "TBD", "date": "2026-07-04", "displayDate": "Jul 4, 2026", "stage": "Round of 16" }
+      ]
+    },
+    {
+      "id": "los_angeles",
+      "name": "SoFi Stadium",
+      "fifaName": "Los Angeles Stadium",
+      "city": "Inglewood",
+      "state": "California",
+      "country": "United States",
+      "capacity": 70000,
+      "yearOpened": 2020,
+      "architecturalStyle": "Translucent ETFE canopy roof with open sides; the most expensive stadium ever built",
+      "historicalFacts": [
+        "Cost roughly $5.5 billion — the most expensive stadium in the world",
+        "Hosted Super Bowl LVI (2022)",
+        "Hosted the United States' tournament opener against Paraguay"
+      ],
+      "matchesHosted": [
+        { "teams": "United States vs. Paraguay", "date": "2026-06-12", "displayDate": "Jun 12, 2026", "stage": "Group Stage" },
+        { "teams": "Iran vs. New Zealand", "date": "2026-06-15", "displayDate": "Jun 15, 2026", "stage": "Group Stage" },
+        { "teams": "Switzerland vs. Bosnia-Herzegovina", "date": "2026-06-18", "displayDate": "Jun 18, 2026", "stage": "Group Stage" },
+        { "teams": "Belgium vs. Iran", "date": "2026-06-21", "displayDate": "Jun 21, 2026", "stage": "Group Stage" },
+        { "teams": "Turkey vs. United States", "date": "2026-06-25", "displayDate": "Jun 25, 2026", "stage": "Group Stage" },
+        { "teams": "TBD", "date": "2026-06-28", "displayDate": "Jun 28, 2026", "stage": "Round of 32" },
+        { "teams": "TBD", "date": "2026-07-02", "displayDate": "Jul 2, 2026", "stage": "Round of 32" },
+        { "teams": "TBD", "date": "2026-07-10", "displayDate": "Jul 10, 2026", "stage": "Quarterfinal" }
+      ]
+    },
+    {
+      "id": "guadalajara",
+      "name": "Estadio Akron",
+      "fifaName": "Estadio Guadalajara",
+      "city": "Guadalajara (Zapopan)",
+      "state": null,
+      "country": "Mexico",
+      "capacity": 48000,
+      "yearOpened": 2010,
+      "architecturalStyle": "Spherical, volcano-inspired bowl shape with a distinctive curved facade",
+      "historicalFacts": [
+        "Home of Chivas de Guadalajara",
+        "Hosted the opening and closing ceremonies of the 2011 Pan American Games",
+        "The only one of the 16 venues with no knockout-stage matches in 2026"
+      ],
+      "matchesHosted": [
+        { "teams": "South Korea vs. Czech Republic", "date": "2026-06-11", "displayDate": "Jun 11, 2026", "stage": "Group Stage" },
+        { "teams": "Mexico vs. South Korea", "date": "2026-06-17", "displayDate": "Jun 17, 2026", "stage": "Group Stage" },
+        { "teams": "Colombia vs. Congo", "date": "2026-06-23", "displayDate": "Jun 23, 2026", "stage": "Group Stage" },
+        { "teams": "Uruguay vs. Spain", "date": "2026-06-26", "displayDate": "Jun 26, 2026", "stage": "Group Stage" }
+      ]
+    },
+    {
+      "id": "mexico_city",
+      "name": "Estadio Azteca",
+      "fifaName": "Estadio Ciudad de México",
+      "city": "Mexico City",
+      "state": null,
+      "country": "Mexico",
+      "capacity": 87523,
+      "yearOpened": 1966,
+      "architecturalStyle": "Historic steep concrete bowl engineered for optimal football sightlines",
+      "historicalFacts": [
+        "The only stadium in history to host matches at three World Cups (1970, 1986, 2026)",
+        "Site of Pelé's 1970 final and Maradona's 1986 'Hand of God' and 'Goal of the Century'",
+        "Hosted the 2026 opening match: Mexico 2-0 South Africa, June 11"
+      ],
+      "matchesHosted": [
+        { "teams": "Mexico vs. South Africa", "date": "2026-06-11", "displayDate": "Jun 11, 2026", "stage": "Opening Match" },
+        { "teams": "Colombia vs. Uzbekistan", "date": "2026-06-17", "displayDate": "Jun 17, 2026", "stage": "Group Stage" },
+        { "teams": "Mexico vs. Czech Republic", "date": "2026-06-24", "displayDate": "Jun 24, 2026", "stage": "Group Stage" },
+        { "teams": "TBD", "date": "2026-06-30", "displayDate": "Jun 30, 2026", "stage": "Round of 32" },
+        { "teams": "TBD", "date": "2026-07-06", "displayDate": "Jul 6, 2026", "stage": "Round of 16" }
+      ]
+    },
+    {
+      "id": "monterrey",
+      "name": "Estadio BBVA",
+      "fifaName": "Estadio Monterrey",
+      "city": "Guadalupe (Monterrey)",
+      "state": null,
+      "country": "Mexico",
+      "capacity": 53500,
+      "yearOpened": 2015,
+      "architecturalStyle": "Futuristic exterior resembling metallic gills, overlooking the Cerro de la Silla mountain",
+      "historicalFacts": [
+        "Nicknamed 'The Steel Giant'",
+        "Hosted the 1,000th match in World Cup history (Tunisia vs. Japan, June 20, 2026)",
+        "Home of CF Monterrey (Liga MX)"
+      ],
+      "matchesHosted": [
+        { "teams": "Tunisia vs. Sweden", "date": "2026-06-14", "displayDate": "Jun 14, 2026", "stage": "Group Stage" },
+        { "teams": "Tunisia vs. Japan", "date": "2026-06-20", "displayDate": "Jun 20, 2026", "stage": "Group Stage" },
+        { "teams": "South Korea vs. South Africa", "date": "2026-06-24", "displayDate": "Jun 24, 2026", "stage": "Group Stage" },
+        { "teams": "TBD", "date": "2026-06-29", "displayDate": "Jun 29, 2026", "stage": "Round of 32" }
+      ]
+    },
+    {
+      "id": "toronto",
+      "name": "BMO Field",
+      "fifaName": "Toronto Stadium",
+      "city": "Toronto",
+      "state": "Ontario",
+      "country": "Canada",
+      "capacity": 45000,
+      "yearOpened": 2007,
+      "architecturalStyle": "Compact, soccer-specific stadium with temporary bleachers added for the tournament",
+      "historicalFacts": [
+        "Hosted the final of the 2007 FIFA U-20 World Cup",
+        "Hosted Canada's tournament opener against Bosnia-Herzegovina",
+        "The smallest of the 16 venues at the 2026 World Cup"
+      ],
+      "matchesHosted": [
+        { "teams": "Canada vs. Bosnia-Herzegovina", "date": "2026-06-12", "displayDate": "Jun 12, 2026", "stage": "Group Stage" },
+        { "teams": "Ghana vs. Panama", "date": "2026-06-17", "displayDate": "Jun 17, 2026", "stage": "Group Stage" },
+        { "teams": "Germany vs. Ivory Coast", "date": "2026-06-20", "displayDate": "Jun 20, 2026", "stage": "Group Stage" },
+        { "teams": "Panama vs. Croatia", "date": "2026-06-23", "displayDate": "Jun 23, 2026", "stage": "Group Stage" },
+        { "teams": "Senegal vs. Iraq", "date": "2026-06-26", "displayDate": "Jun 26, 2026", "stage": "Group Stage" },
+        { "teams": "TBD", "date": "2026-07-02", "displayDate": "Jul 2, 2026", "stage": "Round of 32" }
+      ]
+    },
+    {
+      "id": "vancouver",
+      "name": "BC Place",
+      "fifaName": "BC Place Vancouver",
+      "city": "Vancouver",
+      "state": "British Columbia",
+      "country": "Canada",
+      "capacity": 54000,
+      "yearOpened": 1983,
+      "architecturalStyle": "Retractable fabric roof (converted from a fixed dome in 2010), downtown waterfront location",
+      "historicalFacts": [
+        "Hosted the opening and closing ceremonies of the 2010 Winter Olympics",
+        "Hosted the final of the 2015 FIFA Women's World Cup",
+        "Hosts both a Round of 32 and a Round of 16 match in 2026"
+      ],
+      "matchesHosted": [
+        { "teams": "Australia vs. Turkey", "date": "2026-06-13", "displayDate": "Jun 13, 2026", "stage": "Group Stage" },
+        { "teams": "Canada vs. Qatar", "date": "2026-06-18", "displayDate": "Jun 18, 2026", "stage": "Group Stage" },
+        { "teams": "New Zealand vs. Egypt", "date": "2026-06-21", "displayDate": "Jun 21, 2026", "stage": "Group Stage" },
+        { "teams": "Canada vs. Switzerland", "date": "2026-06-24", "displayDate": "Jun 24, 2026", "stage": "Group Stage" },
+        { "teams": "Belgium vs. New Zealand", "date": "2026-06-26", "displayDate": "Jun 26, 2026", "stage": "Group Stage" },
+        { "teams": "TBD", "date": "2026-07-02", "displayDate": "Jul 2, 2026", "stage": "Round of 32" },
+        { "teams": "TBD", "date": "2026-07-07", "displayDate": "Jul 7, 2026", "stage": "Round of 16" }
+      ]
+    }
+  ]
+}

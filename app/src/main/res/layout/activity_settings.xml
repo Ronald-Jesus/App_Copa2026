@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0B1221">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar_settings"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:background="#16213E"
+        app:layout_constraintTop_toTopOf="parent"
+        app:title="Ajustes"
+        app:titleTextColor="#FFFFFF"
+        app:navigationIcon="@drawable/ic_arrow_back" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbar_settings">
+
+        <LinearLayout
+            android:id="@+id/ll_language_list"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="20dp"
+            android:paddingTop="20dp">
+
+            <!-- Item: Português -->
+            <RelativeLayout android:id="@+id/item_pt" android:layout_width="match_parent" android:layout_height="56dp" android:paddingHorizontal="12dp">
+                <ImageView android:id="@+id/flag_pt" android:layout_width="28dp" android:layout_height="28dp" android:layout_centerVertical="true" android:src="@drawable/ic_brasil" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="16dp" android:layout_toEndOf="@id/flag_pt" android:text="Português" android:textColor="@color/white" android:textSize="16sp" />
+                <ImageView android:id="@+id/check_pt" android:layout_width="20dp" android:layout_height="20dp" android:layout_alignParentEnd="true" android:layout_centerVertical="true" android:src="@android:drawable/checkbox_on_background" app:tint="@color/fifa_blue" android:visibility="gone" />
+            </RelativeLayout>
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/fifa_divider" android:layout_marginVertical="4dp" />
+
+            <!-- Item: English -->
+            <RelativeLayout android:id="@+id/item_en" android:layout_width="match_parent" android:layout_height="56dp" android:paddingHorizontal="12dp">
+                <ImageView android:id="@+id/flag_en" android:layout_width="28dp" android:layout_height="28dp" android:layout_centerVertical="true" android:src="@drawable/ic_estados_unidos" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="16dp" android:layout_toEndOf="@id/flag_en" android:text="English" android:textColor="@color/white" android:textSize="16sp" />
+                <ImageView android:id="@+id/check_en" android:layout_width="20dp" android:layout_height="20dp" android:layout_alignParentEnd="true" android:layout_centerVertical="true" android:src="@android:drawable/checkbox_on_background" app:tint="@color/fifa_blue" android:visibility="gone" />
+            </RelativeLayout>
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/fifa_divider" android:layout_marginVertical="4dp" />
+
+            <!-- Item: Español -->
+            <RelativeLayout android:id="@+id/item_es" android:layout_width="match_parent" android:layout_height="56dp" android:paddingHorizontal="12dp">
+                <ImageView android:id="@+id/flag_es" android:layout_width="28dp" android:layout_height="28dp" android:layout_centerVertical="true" android:src="@drawable/ic_espanha" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="16dp" android:layout_toEndOf="@id/flag_es" android:text="Español" android:textColor="@color/white" android:textSize="16sp" />
+                <ImageView android:id="@+id/check_es" android:layout_width="20dp" android:layout_height="20dp" android:layout_alignParentEnd="true" android:layout_centerVertical="true" android:src="@android:drawable/checkbox_on_background" app:tint="@color/fifa_blue" android:visibility="gone" />
+            </RelativeLayout>
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/fifa_divider" android:layout_marginVertical="4dp" />
+
+            <!-- Item: Français -->
+            <RelativeLayout android:id="@+id/item_fr" android:layout_width="match_parent" android:layout_height="56dp" android:paddingHorizontal="12dp">
+                <ImageView android:id="@+id/flag_fr" android:layout_width="28dp" android:layout_height="28dp" android:layout_centerVertical="true" android:src="@drawable/ic_franca" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="16dp" android:layout_toEndOf="@id/flag_fr" android:text="Français" android:textColor="@color/white" android:textSize="16sp" />
+                <ImageView android:id="@+id/check_fr" android:layout_width="20dp" android:layout_height="20dp" android:layout_alignParentEnd="true" android:layout_centerVertical="true" android:src="@android:drawable/checkbox_on_background" app:tint="@color/fifa_blue" android:visibility="gone" />
+            </RelativeLayout>
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/fifa_divider" android:layout_marginVertical="4dp" />
+
+            <!-- Item: Deutsch -->
+            <RelativeLayout android:id="@+id/item_de" android:layout_width="match_parent" android:layout_height="56dp" android:paddingHorizontal="12dp">
+                <ImageView android:id="@+id/flag_de" android:layout_width="28dp" android:layout_height="28dp" android:layout_centerVertical="true" android:src="@drawable/ic_alemanha" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="16dp" android:layout_toEndOf="@id/flag_de" android:text="Deutsch" android:textColor="@color/white" android:textSize="16sp" />
+                <ImageView android:id="@+id/check_de" android:layout_width="20dp" android:layout_height="20dp" android:layout_alignParentEnd="true" android:layout_centerVertical="true" android:src="@android:drawable/checkbox_on_background" app:tint="@color/fifa_blue" android:visibility="gone" />
+            </RelativeLayout>
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/fifa_divider" android:layout_marginVertical="4dp" />
+
+            <!-- Item: العربية -->
+            <RelativeLayout android:id="@+id/item_ar" android:layout_width="match_parent" android:layout_height="56dp" android:paddingHorizontal="12dp">
+                <ImageView android:id="@+id/flag_ar" android:layout_width="28dp" android:layout_height="28dp" android:layout_centerVertical="true" android:src="@drawable/ic_arabia_saudita" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="16dp" android:layout_toEndOf="@id/flag_ar" android:text="العربية" android:textColor="@color/white" android:textSize="16sp" />
+                <ImageView android:id="@+id/check_ar" android:layout_width="20dp" android:layout_height="20dp" android:layout_alignParentEnd="true" android:layout_centerVertical="true" android:src="@android:drawable/checkbox_on_background" app:tint="@color/fifa_blue" android:visibility="gone" />
+            </RelativeLayout>
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/fifa_divider" android:layout_marginVertical="4dp" />
+
+            <!-- Item: Nederlands -->
+            <RelativeLayout android:id="@+id/item_nl" android:layout_width="match_parent" android:layout_height="56dp" android:paddingHorizontal="12dp">
+                <ImageView android:id="@+id/flag_nl" android:layout_width="28dp" android:layout_height="28dp" android:layout_centerVertical="true" android:src="@drawable/ic_holanda" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="16dp" android:layout_toEndOf="@id/flag_nl" android:text="Nederlands" android:textColor="@color/white" android:textSize="16sp" />
+                <ImageView android:id="@+id/check_nl" android:layout_width="20dp" android:layout_height="20dp" android:layout_alignParentEnd="true" android:layout_centerVertical="true" android:src="@android:drawable/checkbox_on_background" app:tint="@color/fifa_blue" android:visibility="gone" />
+            </RelativeLayout>
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/fifa_divider" android:layout_marginVertical="4dp" />
+
+            <!-- Item: 日本語 -->
+            <RelativeLayout android:id="@+id/item_ja" android:layout_width="match_parent" android:layout_height="56dp" android:paddingHorizontal="12dp">
+                <ImageView android:id="@+id/flag_ja" android:layout_width="28dp" android:layout_height="28dp" android:layout_centerVertical="true" android:src="@drawable/ic_japao" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="16dp" android:layout_toEndOf="@id/flag_ja" android:text="日本語" android:textColor="@color/white" android:textSize="16sp" />
+                <ImageView android:id="@+id/check_ja" android:layout_width="20dp" android:layout_height="20dp" android:layout_alignParentEnd="true" android:layout_centerVertical="true" android:src="@android:drawable/checkbox_on_background" app:tint="@color/fifa_blue" android:visibility="gone" />
+            </RelativeLayout>
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/fifa_divider" android:layout_marginVertical="4dp" />
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

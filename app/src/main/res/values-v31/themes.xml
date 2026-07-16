@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.App.Splash" parent="Theme.App_Copa2026">
+        <item name="android:windowBackground">#0B1221</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowSplashScreenBackground">#0B1221</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_logo_2</item>
+    </style>
+</resources>
