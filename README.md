@@ -118,7 +118,7 @@ O projeto segue uma organização em camadas, separando claramente:
 <summary><b>📂 Ver estrutura completa de pastas</b></summary>
 
 ```
-app/src/main/java/br/uniceub/ads/pdm/app_copa2026/
+app/src/main/java/br/uniceub/cic/pdm/app_copa2026/
 ├── adapter/
 │   ├── DateSelectorAdapter.java
 │   ├── MatchDayAdapter.java
@@ -248,15 +248,15 @@ O Master ainda tem muita bagagem pra desfazer antes da próxima Copa. Estas são
 Desenvolvido com 💙 por:
 
 - **Ronald dos Santos de Jesus** — [@Ronald-Jesus](https://github.com/Ronald-Jesus)
-- **Rodrigo Maya Mesquita**
+- **Rodrigo Maya Mesquita** - [@RodrigoMesquita-code](https://github.com/RodrigoMesquita-code)
 
 ---
 
 ## Contexto Acadêmico
 
-Este projeto foi desenvolvido no contexto do curso de **Análise e Desenvolvimento de Sistemas (ADS)** do **UNICEUB**, na disciplina de **Programação para Dispositivos Móveis (PDM)**.
+Este projeto foi desenvolvido no contexto do curso de **Ciência da Computação (CiC)** do **UNICEUB**, na disciplina de **Programação para Dispositivos Móveis (PDM)**.
 
-> *Nota: seção inferida a partir do pacote do projeto (`br.uniceub.ads.pdm`) — ajuste ou remova caso não reflita o contexto correto.*
+> *Nota: seção inferida a partir do pacote do projeto (`br.uniceub.cic.pdm`) — ajuste ou remova caso não reflita o contexto correto.*
 
 ---
 
